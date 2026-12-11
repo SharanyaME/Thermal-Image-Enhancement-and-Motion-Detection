@@ -1,0 +1,23 @@
+# Build files
+build/
+
+# Executables
+*.exe
+*.dll
+
+# Object files
+*.o
+*.obj
+
+# IDE files
+.vscode/
+
+# Generated output images
+thermal_*.png
+
+# Debug logs
+build_error.txt
+
+# Old practice files
+sample.jpg
+test.cpp
